@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<array>
+	<dict>
+		<key>phrase</key>
+		<string>지금까지 논의를 정리하고 결론을 말해줘.
+
+1. 논의한 내용을 먼저 짧게 정리해줘: 무엇을 정하려는지, 나온 선택지, 확인된 사실.
+2. 객관적으로 적절한 선택을 하는 데 필요한 내용을 정리해줘: 판단 기준, 선택지마다의 장단점, 아직 확인되지 않은 것.
+3. 결론을 한 문장으로 설명하고 근거를 제시해줘. 확인한 사실과 추측은 구분해줘.
+4. 그래서 지금 내가 무엇을 하면 되는지 말해줘. 내가 할 일이 없으면 "할 일 없음"이라고 쓰고, 네가 이어서 할 일을 한 줄로 적어줘.
+
+아직 결론을 낼 수 없으면 "결론 없음"이라고 쓰고, 무엇을 확인하면 결론이 나는지 한 줄로 적어줘.
+군더더기 없이 핵심만 간결하게 출력해줘.</string>
+		<key>shortcut</key>
+		<string>:결론</string>
+	</dict>
+</array>
+</plist>
